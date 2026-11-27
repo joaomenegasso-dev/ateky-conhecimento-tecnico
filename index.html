@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ateky Academy - Conhecimento Técnico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage" id="stage">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Ateky">
+          <defs>
+            <linearGradient id="atekyA" x1="8" y1="40" x2="40" y2="8" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#00a8ff"/>
+              <stop offset="1" stop-color="#72d7ff"/>
+            </linearGradient>
+          </defs>
+          <path d="M24 5 8 40h8l3.4-7.8h13.2L36 40h6L24 5Zm-2.2 21.2 3.9-9 4 9h-7.9Z" fill="url(#atekyA)"/>
+          <path d="M8 43h32" stroke="#ef2b3f" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <strong>Ateky <span>Academy</span></strong>
+          <small>Centro de conhecimento técnico</small>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="slide-status"><i></i><span id="moduleName">Apresentação</span></span>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Abrir índice">
+          <span class="menu-icon"></span>
+          Índice
+        </button>
+      </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar" aria-label="Índice dos slides">
+      <div class="sidebar-heading">
+        <span>Conteúdo</span>
+        <button id="closeMenu" type="button" aria-label="Fechar índice">&times;</button>
+      </div>
+      <div class="thumbnails" id="thumbnails"></div>
+    </aside>
+
+    <div class="slide-frame" id="slideFrame" aria-live="polite">
+      <img id="slideImage" class="slide-media" alt="Slide da apresentação">
+      <video id="slideVideo" class="slide-media" muted loop playsinline controls preload="metadata">
+        <source src="video.mp4" type="video/mp4">
+      </video>
+      <div class="slide-chip" id="slideChip">01</div>
+    </div>
+
+    <nav class="controls" aria-label="Controles da apresentação">
+      <button id="previous" type="button" aria-label="Slide anterior">&#8249;</button>
+      <div class="counter"><span id="current">1</span> / <span id="total">20</span></div>
+      <button id="next" type="button" aria-label="Próximo slide">&#8250;</button>
+      <button id="fullscreen" type="button" aria-label="Tela cheia">Tela cheia</button>
+    </nav>
+
+    <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
